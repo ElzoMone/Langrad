@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-e7831574c0a083a41779c646",
+      "category": "journalism",
+      "title": "KW 48: Die Woche, in der zivilgesellschaftliche Projekte um ihre Existenz ringen",
+      "author": "Anna Biselli",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/kw-48-die-woche-in-der-zivilgesellschaftliche-projekte-um-ihre-existenz-ringen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-11-28"
+    },
+    {
+      "id": "netzpolitik-eced80cf05dfcadfe5e5ab8b",
+      "category": "journalism",
+      "title": "KI-Kritik für Imbiss-Flyer: Im Auge des Betrachters",
+      "author": "Lucas Fiola",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/ki-kritik-imbissbude-im-auge-des-betrachters/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-11-28"
+    },
+    {
       "id": "netzpolitik-7fcfb791fec130f4bfd7a46e",
       "category": "journalism",
       "title": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-bb7cab573d01560ddec9b7fd",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-1cd921ee26bf355b3509f7ce",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-cad2d1539441c536aa7db843",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-da7f5517dcd40271cf3f9c80",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-06455c4a7173c6def161aabc",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-c6720cd546d95e1170afce13",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-6c132da505d641bf07562aa0",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-1fa887b4e7d880c18adb22e7",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-e2cf273bd5a2895c04ca57d5",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-27"
+      "added": "2026-11-28"
     },
     {
       "id": "netzpolitik-87f67cf891ad80af8108e4d1",
@@ -695,30 +719,6 @@
       "text": "",
       "words": 0,
       "added": "2026-11-13"
-    },
-    {
-      "id": "netzpolitik-28fe0805cb5d243e76dc2f03",
-      "category": "journalism",
-      "title": "Kurz vor Bundestagsabstimmung: An welchen Stellen Union und SPD die Geheimdienstreform ausbauen",
-      "author": "Daniel Leisegang",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kurz-vor-bundestagsabstimmung-an-welchen-stellen-union-und-spd-die-geheimdienstreform-ausbauen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-13"
-    },
-    {
-      "id": "netzpolitik-c281ef739024887e36998f6f",
-      "category": "journalism",
-      "title": "Aktionstage zu Rechenzentren: Gegen KI, Kapitalismus und Umweltzerstörung",
-      "author": "Muna Turki",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/aktionstage-zu-rechenzentren-gegen-ki-kapitalismus-und-umweltzerstoerung/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-12"
     },
     {
       "id": "dewiki-9970256",
