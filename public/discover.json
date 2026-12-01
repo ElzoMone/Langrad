@@ -145,6 +145,66 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-24266303e1fdb391128b6463",
+      "category": "journalism",
+      "title": "Verfassungsbeschwerden: Wer verteidigt unsere Grundrechte?",
+      "author": "Constanze",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/verfassungsbeschwerden-wer-verteidigt-unsere-grundrechte/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-01"
+    },
+    {
+      "id": "netzpolitik-bda2ff10e1420b2c4dc1caae",
+      "category": "journalism",
+      "title": "Geplante Obsoleszenz: Wenn dein Auto keine Updates mehr bekommt",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/geplante-obsoleszenz-wenn-dein-auto-keine-updates-mehr-bekommt/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-01"
+    },
+    {
+      "id": "netzpolitik-0cc3f26cb69042f0eee30e88",
+      "category": "journalism",
+      "title": "Forscher legt Finger in die Wunde: Vier unbequeme Fragen an den Kids Act",
+      "author": "Sebastian Meineck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/forscher-legt-finger-in-die-wunde-vier-unbequeme-fragen-an-den-kids-act/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-01"
+    },
+    {
+      "id": "netzpolitik-bd935c7747f207b67a7e17df",
+      "category": "journalism",
+      "title": "Der Fall Autistici/Inventati: Europa ist schutzlos gegen willkürliche US-Sanktionen",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/der-fall-autistici-inventati-europa-ist-schutzlos-gegen-willkuerliche-us-sanktionen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-01"
+    },
+    {
+      "id": "netzpolitik-5a909c07e2b827d532b22744",
+      "category": "journalism",
+      "title": "Wir machen Menschen sichtbar: Hand in Hand für eine solidarische Gesellschaft",
+      "author": "Anna Biselli",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/wir-machen-menschen-sichtbar-hand-in-hand-fuer-eine-solidarische-gesellschaft/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-01"
+    },
+    {
       "id": "netzpolitik-08cbbe97690d749c7c23560e",
       "category": "journalism",
       "title": "Bezahlkarte für Geflüchtete: „Es fühlt sich an wie eine Kollektivstrafe“",
@@ -154,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-b41bc8a3764099f6cab124e9",
@@ -166,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-e7831574c0a083a41779c646",
@@ -178,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-eced80cf05dfcadfe5e5ab8b",
@@ -190,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-7fcfb791fec130f4bfd7a46e",
@@ -202,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-bb7cab573d01560ddec9b7fd",
@@ -214,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-1cd921ee26bf355b3509f7ce",
@@ -226,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
       "id": "netzpolitik-cad2d1539441c536aa7db843",
@@ -659,66 +719,6 @@
       "text": "",
       "words": 0,
       "added": "2026-11-18"
-    },
-    {
-      "id": "netzpolitik-64c76274ed23869a2a233612",
-      "category": "journalism",
-      "title": "Psychisch-Kranken-Gesetz in Schleswig-Holstein: Polizei soll bei angenommener Fremdgefährdung informiert werden",
-      "author": "Anna Biselli",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/psychisch-kranken-gesetz-in-schleswig-holstein-polizei-soll-bei-angenommener-fremdgefaehrdung-informiert-werden/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-17"
-    },
-    {
-      "id": "netzpolitik-4b8a65ab5740cc025f851769",
-      "category": "journalism",
-      "title": "Digital Fairness Act: Eine verpasste Chance",
-      "author": "Ingo Dachwitz",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/digital-fairness-act-eine-verpasste-chance/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-17"
-    },
-    {
-      "id": "netzpolitik-7191ff0ea81687a21aa81e2a",
-      "category": "journalism",
-      "title": "Gesetz zur digitalen Fairness: Wie die EU Verbraucher im Internet schützen will",
-      "author": "Anna Ströbele Romero",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/gesetz-zur-digitalen-fairness-wie-die-eu-verbraucher-im-internet-schuetzen-will/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-16"
-    },
-    {
-      "id": "netzpolitik-a5c5a5f6a696b30a0d2d0d3e",
-      "category": "journalism",
-      "title": "GovTech Deutschland: Gut vernetzt, schlecht durchleuchtet",
-      "author": "Esther Menhard",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/govtech-deutschland-gut-vernetzt-schlecht-durchleuchtet/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-16"
-    },
-    {
-      "id": "netzpolitik-dd0dd1c9d4e337b950e5d86d",
-      "category": "journalism",
-      "title": "KI-Infrastruktur und Politik: Die neuen Powerplayer bei Meta",
-      "author": "Tomas Rudl",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/ki-infrastruktur-und-politik-die-neuen-powerplayer-bei-meta/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-16"
     },
     {
       "id": "dewiki-707982",
