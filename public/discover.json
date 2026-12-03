@@ -145,6 +145,66 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-b106af4c74abf2fb2c6e726c",
+      "category": "journalism",
+      "title": "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/chatkontrolle-verhandlungen-zivilgesellschaft-warnt-vor-ausweitung-der-ueberwachung/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "netzpolitik-7f2e182f58ceb77724ad76bf",
+      "category": "journalism",
+      "title": "EU-Vorschlag: In welche Richtung die Digitalsteuer gehen kann",
+      "author": "Tomas Rudl",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/eu-vorschlag-in-welche-richtung-die-digitalsteuer-gehen-kann/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "netzpolitik-6d90bc42efca62f282a4ad6c",
+      "category": "journalism",
+      "title": "Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist",
+      "author": "Sebastian Meineck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "netzpolitik-f82b1a12a779654801cab9e0",
+      "category": "journalism",
+      "title": "Nudifier-Verbot: Wie die EU sexualisierte Deepfakes eindämmen will",
+      "author": "Chris Köver",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/nudifier-verbot-wie-die-eu-sexualisierte-deepfakes-eindaemmen-will/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "netzpolitik-34b4f8b8bd73072012148e8a",
+      "category": "journalism",
+      "title": "Data Workers United: Datenarbeiter:innen hinter KI vereinen ihre Kräfte",
+      "author": "Ingo Dachwitz",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-03"
+    },
+    {
       "id": "netzpolitik-24266303e1fdb391128b6463",
       "category": "journalism",
       "title": "Verfassungsbeschwerden: Wer verteidigt unsere Grundrechte?",
@@ -154,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-bda2ff10e1420b2c4dc1caae",
@@ -166,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-0cc3f26cb69042f0eee30e88",
@@ -178,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-bd935c7747f207b67a7e17df",
@@ -190,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-5a909c07e2b827d532b22744",
@@ -202,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-08cbbe97690d749c7c23560e",
@@ -214,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-b41bc8a3764099f6cab124e9",
@@ -226,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-01"
+      "added": "2026-12-03"
     },
     {
       "id": "netzpolitik-e7831574c0a083a41779c646",
@@ -661,64 +721,14 @@
       "added": "2026-11-19"
     },
     {
-      "id": "netzpolitik-425794dcd841f01e38a9a96e",
-      "category": "journalism",
-      "title": "Amazon Ring rüstet auf: Endlich autonome Drohnen für die Heimüberwachung!",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/amazon-ring-ruestet-auf-endlich-autonome-drohnen-fuer-die-heimueberwachung/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-19"
-    },
-    {
-      "id": "netzpolitik-7dac8b7304ec8ae0f9663b00",
-      "category": "journalism",
-      "title": "Geheimdienstreform: Das ist keine Sicherheit",
-      "author": "Anna Biselli",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/geheimdienstreform-das-ist-keine-sicherheit/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-19"
-    },
-    {
-      "id": "netzpolitik-8e137a8d2b5910bd82b92de6",
-      "category": "journalism",
-      "title": "Bundeshaushalt: Bund verschleiert KI-Ausgaben",
-      "author": "Esther Menhard",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/bundeshaushalt-bund-verschleiert-ki-ausgaben/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-18"
-    },
-    {
-      "id": "netzpolitik-36b1996e0e4b6a71b75425cd",
-      "category": "journalism",
-      "title": "Analyse des Koalitionsvertrages: Automatisierte Datenanalyse kommt auch in Mecklenburg-Vorpommern",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/analyse-des-koalitionsvertrages-automatisierte-datenanalyse-kommt-auch-in-mecklenburg-vorpommern/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-18"
-    },
-    {
-      "id": "netzpolitik-dae968fcb79ca284b49b6a3b",
-      "category": "journalism",
-      "title": "Brief an Abgeordnete: 28 Organisationen wehren sich gegen Geheimdienstreform",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/brief-an-abgeordnete-28-organisationen-wehren-sich-gegen-geheimdienstreform/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-18"
+      "id": "dewiki-7516939",
+      "title": "Troësne",
+      "text": "Die Troësne (auch: Troesne) ist ein Fluss in Frankreich, der in den Regionen Hauts-de-France und Normandie verläuft. Sie entspringt im Gemeindegebiet von Hénonville, entwässert generell Richtung Nordwest bis West und mündet nach rund 27 Kilometern im Stadtgebiet von Gisors als linker Nebenfluss in die Epte. Im Oberlauf ist der Fluss kanalisiert und trägt den Namen Canal de Marquemont, erst ab Chaumont-en-Vexin ist er unter seinem eigentlichen Namen bekannt.\nAuf ihrem Weg durchquert die Troësne die Départements Oise und Eure.\n\nIm Gemeindegebiet von Fleury nimmt der Canal de Marquemont den 10,6 km langen Bach Ru du Mesnil, bei Trie-Château die Troësne die Aunette auf.",
+      "words": 101,
+      "topic": "География",
+      "level": "B2",
+      "added": "2026-12-03",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=215045739"
     },
     {
       "id": "dewiki-707982",
