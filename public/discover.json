@@ -145,6 +145,42 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-02fa13726fa8f53b613b906a",
+      "category": "journalism",
+      "title": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
+      "author": "Esther Menhard",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/verwaltungsdigitalisierung-niedrige-huerden-fuer-datenaustausch-hohe-huerden-fuer-transparenz-und-widerspruch/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "netzpolitik-75e70097c9778e0c46bf473d",
+      "category": "journalism",
+      "title": "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/brief-an-rot-gruen-rot-ccc-amnesty-und-co-fordern-kurswechsel-in-berlins-sicherheitspolitik/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "netzpolitik-baa39f9aa4f190278b937cf7",
+      "category": "journalism",
+      "title": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+      "author": "Ingo Dachwitz",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-04"
+    },
+    {
       "id": "netzpolitik-b106af4c74abf2fb2c6e726c",
       "category": "journalism",
       "title": "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
@@ -154,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-7f2e182f58ceb77724ad76bf",
@@ -166,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-6d90bc42efca62f282a4ad6c",
@@ -178,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-f82b1a12a779654801cab9e0",
@@ -190,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-34b4f8b8bd73072012148e8a",
@@ -202,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-24266303e1fdb391128b6463",
@@ -214,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-bda2ff10e1420b2c4dc1caae",
@@ -226,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-0cc3f26cb69042f0eee30e88",
@@ -238,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-bd935c7747f207b67a7e17df",
@@ -250,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-03"
+      "added": "2026-12-04"
     },
     {
       "id": "netzpolitik-5a909c07e2b827d532b22744",
@@ -683,42 +719,6 @@
       "text": "",
       "words": 0,
       "added": "2026-11-20"
-    },
-    {
-      "id": "netzpolitik-26ce26badc9d94dde9e6c6c0",
-      "category": "journalism",
-      "title": "Bundeshaushalt: Kein Moos für Open Source",
-      "author": "Esther Menhard",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/bundeshaushalt-kein-moos-fuer-open-source/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-20"
-    },
-    {
-      "id": "netzpolitik-da426c6ac0ecac3f9b9b3be7",
-      "category": "journalism",
-      "title": "UN-Konferenz zu autonomen Waffen: Maschine am Abzug",
-      "author": "Gastbeitrag",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/un-konferenz-zu-autonomen-waffen-maschine-am-abzug/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-20"
-    },
-    {
-      "id": "netzpolitik-ad83dafdff4b787815a747df",
-      "category": "journalism",
-      "title": "KW 46: Die Woche, in der wir Richtung Geheimpolizei gehen",
-      "author": "Chris Köver",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kw-46-die-woche-in-der-wir-richtung-geheimpolizei-gehen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-19"
     },
     {
       "id": "dewiki-7516939",
