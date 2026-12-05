@@ -145,6 +145,66 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-d761fac0d695e75871961fdc",
+      "category": "journalism",
+      "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
+      "author": "Daniel Leisegang",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "netzpolitik-ecc17f95ef93775f8d997d2c",
+      "category": "journalism",
+      "title": "Melde-Mechanismen: Meta bessert oberflächlich nach",
+      "author": "Anna Ströbele Romero",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "netzpolitik-1204782474fd211c8e75bd82",
+      "category": "journalism",
+      "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
+      "author": "Tomas Rudl",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "netzpolitik-e5bbdcbbb268c76864724d8c",
+      "category": "journalism",
+      "title": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
+      "author": "Sebastian Meineck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "netzpolitik-095fb51c198f31a9e732e43a",
+      "category": "journalism",
+      "title": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
+      "author": "Timur Vorkul",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-05"
+    },
+    {
       "id": "netzpolitik-02fa13726fa8f53b613b906a",
       "category": "journalism",
       "title": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
@@ -154,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-75e70097c9778e0c46bf473d",
@@ -166,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-baa39f9aa4f190278b937cf7",
@@ -178,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-b106af4c74abf2fb2c6e726c",
@@ -190,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-7f2e182f58ceb77724ad76bf",
@@ -202,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-6d90bc42efca62f282a4ad6c",
@@ -214,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-f82b1a12a779654801cab9e0",
@@ -226,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-04"
+      "added": "2026-12-05"
     },
     {
       "id": "netzpolitik-34b4f8b8bd73072012148e8a",
@@ -661,64 +721,24 @@
       "added": "2026-11-23"
     },
     {
-      "id": "netzpolitik-5e4b872dd858af9db2e4d3f9",
-      "category": "journalism",
-      "title": "Games-Branche: Arbeitskampf bei GTA VI",
-      "author": "Carla Rochel",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/games-branche-arbeitskampf-bei-gta-vi/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-22"
+      "id": "dewiki-4002051",
+      "title": "Portikus der Livia",
+      "text": "Die Portikus der Livia (lateinisch Porticus Liviae) war ein Bauwerk in Rom, das von Augustus zu Ehren seiner Ehefrau Livia Drusilla errichtet wurde.\nIm Jahr 15 v. Chr. begann Augustus den Bau über dem Haus des Publius Vedius Pollio, eines reichen Freigelassenen und Beraters des Augustus, der ihm seine Güter vererbte. Im Jahr 7 v. Chr. war der Komplex vollendet und wurde der Livia und ihrem Sohn Tiberius anlässlich dessen Triumphs gewidmet. Die Portikus lag auf dem Esquilin, südlich des Clivus Suburanus und nördlich der später erbauten Trajansthermen.\nDie rechteckige Portikus hatte die Ausmaße von 115 m auf 75 m. Sie war nach außen mit einer Mauer geschlossen und hatte innen zwei umlaufende Säulenreihen. An den zwei Längsseiten lagen je drei Absiden, je zwei halbkreisförmige und eine quadratische. An der Südseite gab es zusätzlich eine größere Apsis. Der Eingang lag an der Nordseite, an der eine Treppe zum Clivus Suburanus führte. Im Zentrum gab es eine Struktur, die als Brunnen identifiziert werden kann oder möglicherweise der von Livia gestiftete Altar der Concordia war. Die Freifläche war mit Bäumen, Blumenbeeten und Statuen als öffentlicher Park gestaltet.\nDie Portikus war bei der römischen Bevölkerung sehr beliebt und wurde bis ins 5. Jahrhundert genutzt. Danach wurde sie in einen Friedhof umgewandelt. Über dem Nordostteil wurde das Kloster Santa Lucia in Selci errichtet.\nBei Ausgrabungen 1984 wurden Reste der Portikus und der Vorgängerbauten gefunden.",
+      "words": 224,
+      "topic": "История",
+      "level": "B1",
+      "added": "2026-12-05",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=270067367"
     },
     {
-      "id": "netzpolitik-405f14fb0ffa62b99b8ce7cc",
-      "category": "journalism",
-      "title": "Unterschätzte Schufa-Urteile des Bundesgerichtshofs: Transparenz erst, wenn es wehtut",
-      "author": "Gastbeitrag",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/unterschaetzte-schufa-urteile-des-bundesgerichtshofs-transparenz-erst-wenn-es-wehtut/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-22"
-    },
-    {
-      "id": "netzpolitik-3d30ffe916706a82878e566d",
-      "category": "journalism",
-      "title": "Geplante Änderungen der DSGVO: Datenmissbrauch am Arbeitsplatz könnte bald schwerer aufzudecken sein",
-      "author": "Muna Turki",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/geplante-aenderungen-der-dsgvo-datenmissbrauch-am-arbeitsplatz-koennte-bald-schwerer-aufzudecken-sein/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-22"
-    },
-    {
-      "id": "netzpolitik-dcd765e16c5c4be4e564fe9a",
-      "category": "journalism",
-      "title": "Wir brauchen jetzt Deine Hilfe: Uns fehlen noch 477.000 Euro!",
-      "author": "netzpolitik.org",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/wir-brauchen-jetzt-deine-hilfe-uns-fehlen-noch-477-000-euro/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-21"
-    },
-    {
-      "id": "netzpolitik-7032658c970768ef4257eafa",
-      "category": "journalism",
-      "title": "Pläne der Bundesregierung: Dutzende Organisationen warnen vor KI bei Migrationsverfahren",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/plaene-der-bundesregierung-dutzende-organisationen-warnen-vor-ki-bei-migrationsverfahren/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-20"
+      "id": "dewiki-7019424",
+      "title": "Aksu (Antalya)",
+      "text": "Vorlage:Infobox Ort in der Türkei/Wartung/EinwohnerOrtFehlt\nAksu (türkisch für weißes Wasser) ist eine Stadt im gleichnamigen Landkreis der türkischen Provinz Antalya und gleichzeitig ein Stadtbezirk der 1993 geschaffenen Büyükşehir belediyesi Antalya (Großstadtgemeinde/Metropolprovinz).\nDer Landkreis liegt nordöstlich der Provinzhauptstadt und grenzt im Osten an Serik, im Westen an Döşemealtı, Kepez und Muratpaşa, im Norden an die Provinz Burdur und im Süden ans Mittelmeer. Durch den Kreis verlaufen die der Mittelmeerküste folgende Straße D 400 und nach Norden die D 685, die Verbindungsstraße von Antalya nach Isparta. Von Norden nach Süden durchquert der gleichnamige Fluss Aksu Çayı (Mittelmeer) den Kreis.\nSeit einer Gebietsreform 2014 ist die Gemeinde mit dem Landkreis flächen- und einwohnermäßig identisch, alle ehemaligen Köy (Dörfer) und Belediye (Gemeinden) des Kreises wurden Mahalla (Ortsteile) der Stadt.\nLaut Stadtlogo erhielt Aksu 2009 den Status einer Belediye (Gemeinde).",
+      "words": 134,
+      "topic": "География",
+      "level": "B2",
+      "added": "2026-12-05",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=267735806"
     },
     {
       "id": "dewiki-7516939",
