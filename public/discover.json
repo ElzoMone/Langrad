@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-09415a2383b0f886854c55b4",
+      "category": "journalism",
+      "title": "Trugbild: Schoßhund als Nebenjob",
+      "author": "Vincent Först",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-06"
+    },
+    {
+      "id": "netzpolitik-becf0fcedd49dc92478a338a",
+      "category": "journalism",
+      "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-06"
+    },
+    {
       "id": "netzpolitik-d761fac0d695e75871961fdc",
       "category": "journalism",
       "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-ecc17f95ef93775f8d997d2c",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-1204782474fd211c8e75bd82",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-e5bbdcbbb268c76864724d8c",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-095fb51c198f31a9e732e43a",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-02fa13726fa8f53b613b906a",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-75e70097c9778e0c46bf473d",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-baa39f9aa4f190278b937cf7",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-b106af4c74abf2fb2c6e726c",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-7f2e182f58ceb77724ad76bf",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-05"
+      "added": "2026-12-06"
     },
     {
       "id": "netzpolitik-6d90bc42efca62f282a4ad6c",
@@ -691,30 +715,6 @@
       "author": "Markus Reuter",
       "source": "netzpolitik.org",
       "sourceURL": "https://netzpolitik.org/2026/kampagne-gegen-antisemitismus-slopaganda-und-das-ganz-grosse-hufeisen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-23"
-    },
-    {
-      "id": "netzpolitik-e99c393c74a7378a476fa590",
-      "category": "journalism",
-      "title": "Interview: Wie die Sicherheit von digitalen Gesundheitsanwendungen geprüft wird",
-      "author": "Anna Biselli",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/interview-wie-die-sicherheit-von-digitalen-gesundheitsanwendungen-geprueft-wird/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-23"
-    },
-    {
-      "id": "netzpolitik-067d80b9fabb704d9e05dcd6",
-      "category": "journalism",
-      "title": "Heimlicher Zugriff auf Fahrzeugdaten: Die Auto-Branche als verlängerter Arm der Geheimdienste",
-      "author": "Constanze",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/heimlicher-zugriff-auf-fahrzeugdaten-die-auto-branche-als-verlaengerter-arm-der-geheimdienste/",
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
