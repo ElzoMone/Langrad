@@ -145,6 +145,54 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-f2e8fbff5342c5b68b724f90",
+      "category": "journalism",
+      "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
+      "author": "Tomas Rudl",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "netzpolitik-141e20e5f02e15f53fb5c126",
+      "category": "journalism",
+      "title": "Bundespolizei: BfDI warnt vor Überwachung mit kommerziellen Handy-Standortdaten",
+      "author": "Sebastian Meineck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/bundespolizei-bfdi-warnt-vor-ueberwachung-mit-kommerziellen-handy-standortdaten/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "netzpolitik-779eb4d62aaa3d8c0dfaf633",
+      "category": "journalism",
+      "title": "Sachsen-Anhalt: Gelassenheit ist keine Option",
+      "author": "Anna Biselli",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/sachsen-anhalt-gelassenheit-ist-keine-option/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "netzpolitik-fe692bf15254a595c70530c5",
+      "category": "journalism",
+      "title": "Wir befreien Informationen: Den Überwachern auf der Spur",
+      "author": "Ingo Dachwitz",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/wir-befreien-informationen-den-ueberwachern-auf-der-spur/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-09"
+    },
+    {
       "id": "netzpolitik-dc0f0884ff036052613be04b",
       "category": "journalism",
       "title": "Gefahrenabwehr in Berlin: Dieser Mann soll eine elektronische Fußfessel tragen, weil er an einem Kraftwerk vorbeipaddelte",
@@ -154,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-7d158c5ded0dba155c1c4748",
@@ -166,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-d1dbf413f015d98491920a42",
@@ -178,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-b5f3c98f5156e1ea9d7bcd52",
@@ -190,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-361c9dba20969769d74429fe",
@@ -202,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-09415a2383b0f886854c55b4",
@@ -214,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-becf0fcedd49dc92478a338a",
@@ -226,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-d761fac0d695e75871961fdc",
@@ -238,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-08"
+      "added": "2026-12-09"
     },
     {
       "id": "netzpolitik-ecc17f95ef93775f8d997d2c",
@@ -673,52 +721,24 @@
       "added": "2026-11-26"
     },
     {
-      "id": "netzpolitik-1a684052c6d6306d56c3d73c",
-      "category": "journalism",
-      "title": "Gesetz gegen digitale Gewalt: Bundesrat will strengere Regeln für Smart Glasses",
-      "author": "Chris Köver",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/gesetz-gegen-digitale-gewalt-bundesrat-will-strengere-regeln-fuer-smart-glasses/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-25"
+      "id": "dewiki-198967",
+      "title": "Yue Fei",
+      "text": "Yue Fei (岳飛, * 1103; † 3. Februar 1142, hingerichtet) war im Kaiserreich China ein chinesischer Volksheld und Heerführer der nationalchinesischen Song-Dynastie, die damals um ihre Existenz kämpfte.\nEnde 1126 hatten die Jurchen (Jin-Dynastie) den Song-Kaiser Huizong, seinen Sohn Qinzong und den fast gesamten Hofstaat in Kaifeng gefangen genommen und in die Mandschurei deportiert. 1129/30 überschritten sie den Jangtsekiang, eroberten auch Nanjing, Hangzhou und wurden erst von Bauernaufständen und der Existenz einer feindlichen Flotte auf dem Yangtse zum Rückzug bewogen.\nYue Fei war in der Folgezeit der erfolgreichste Truppenführer der südlichen Song, galt als volkstümlich und fürsorglich. Er arbeitete ursprünglich für einen Grundbesitzer, ging dann zur Armee und organisierte die Bauern darin. 1134/35 eroberte er die Sperrfestung Xiangyang zurück und verdrängte die Jurchen und deren chinesischen Vasallen Liu Yu. Letzterer war 1128/32 in Kaifeng als Herrscher eingesetzt worden, da die Jin noch nicht den Willen und die Erfahrung zur Verwaltung des eroberten Landes hatten. Mit den Niederlagen gegen Yue Fei wurde Liu Yu wertlos und 1137 abgesetzt.\nBei den Kämpfen der Song-Militärs mit den Jurchen und mit einer Piratenflotte auf dem Jangtsekiang wurde eine Flotte von Schaufelradbooten eingesetzt, ebenso wie Gas- und Explosivbomben. Yue Fei besiegte die technisch überlegene Piratenflotte des Yang Yao mittels Treibholz, das den Schaufelradantrieb der feindlichen Schiffe blockierte.\nIm Jahr 1138 marschierte Yue Fei bereits auf Kaifeng, als der kriegsmüde Kaiser Gaozong unter der Beratung seines Kanzlers Qin Hui (* 1090, † 1155, seit 1131 Kanzler) ein erstes Abkommen schloss.\n\nIm Oktober 1141 stellte der Jin-Heerführer Prinz Zongbi seine Forderungen nach der Grenze am Huai-Fluss und einem jährlichen Tribut von Seide und Silber, die zwei Monate später akzeptiert wurden. Im Gegenzug setzte der Song-Kaiser die Rückkehr seiner Mutter und die Überführung seines verstorbenen Vaters durch. Damit kam es 1142 zum Frieden.\nDer populäre Yue Fei – ein Verfechter der Rückeroberung Nordchinas – wurde durch den Hof verhaftet und quasi als Vorbedingung des Friedensvertrages im Gefängnis hingerichtet, was seinen Gegner Qin Hui ins schlechteste Licht stellt. Man sagte, dass der Hof diese Politik gewählt habe, um den militärischen Führern keine Macht und Handlungsfreiheit zu gewähren: Man zog ein verkleinertes China mit zentraler Zivilgewalt einem geeinten, aber von Dezentralisation und Militärgewalt bedrohten China vor. Andererseits besaß Qin Hui umfangreiche Ländereien bei Nanjing, die durch die Truppenaushebungen besonders betroffen waren, und verfolgte insofern auch Eigeninteressen.\n„Reißt kein Haus ein, weil ihr Feuerholz braucht, auch nicht, wenn ihr friert und bestehlt das Volk nicht, selbst wenn ihr Hunger leidet.“",
+      "words": 389,
+      "topic": "История",
+      "level": "B2",
+      "added": "2026-12-09",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=238020543"
     },
     {
-      "id": "netzpolitik-5e7e98274ce8e9c9f691968e",
-      "category": "journalism",
-      "title": "Vermummungsverbot: Ein Mensch muss ins Gefängnis, weil er sein Gesicht schützte",
-      "author": "Martin Schwarzbeck",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/vermummungsverbot-ein-mensch-muss-ins-gefaengnis-weil-er-sein-gesicht-schuetzte/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-25"
-    },
-    {
-      "id": "netzpolitik-d3c8fb426fd0f6cc4ffe204b",
-      "category": "journalism",
-      "title": "Einsamkeit im Alter: „Aber wenigstens hören Sie mir zu“",
-      "author": "Carla Rochel",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/einsamkeit-im-alter-aber-wenigstens-hoeren-sie-mir-zu/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-24"
-    },
-    {
-      "id": "netzpolitik-1ce2a7f81087f5f15c3f9f66",
-      "category": "journalism",
-      "title": "KW 47: Die Woche, in der wir Dich brauchen",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kw-47-die-woche-in-der-wir-dich-brauchen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-24"
+      "id": "dewiki-6951148",
+      "title": "Brückenbauwerk Im Riepelsiepen",
+      "text": "Das Brückenbauwerk Im Riepelsiepen ist eine denkmalgeschützte Steinbogenbrücke über die ehemalige Bahnstrecke Wuppertal-Wichlinghausen–Hattingen in der nordrhein-westfälischen Stadt Sprockhövel. Sie ist derzeit nur für Fußgänger nutzbar.\nDie Brücke wurde im Jahr 1884 mit der Bahnstrecke errichtet und überspannt einen Einschnitt der Bahntrasse in einem Härtlingsrücken aus Sandstein. Aus diesem Material wurde sie auch erbaut. Ihr ursprünglicher Zweck bestand in der Zuwegung zum Hof Im Riepelsiepen, der durch den Bau der Eisenbahnstrecke von seinen nördlichen Ländereien getrennt wurde.\nDaneben wurde sie von der Arbeiterschaft der benachbarten Zeche Alte Haase und Erholungssuchenden genutzt. Nach Unterschutzstellung als Baudenkmal im Jahr 2007 wurde die Brücke 2008 saniert.",
+      "words": 100,
+      "topic": "География",
+      "level": "B2",
+      "added": "2026-12-09",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=210400944"
     },
     {
       "id": "dewiki-3008500",
