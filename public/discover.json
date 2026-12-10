@@ -145,6 +145,54 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-9270b2318cc667e897417116",
+      "category": "journalism",
+      "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
+      "author": "Leonhard Pitz",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/digitales-bezahlen-parlament-und-eu-laender-einigen-sich-auf-digitalen-euro/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "netzpolitik-f3f005fe17c9789860008ee6",
+      "category": "journalism",
+      "title": "Rechtsextreme Regierung in Sachsen-Anhalt: Digitalminister René Meiß startet mit Interessenkonflikt ins Amt",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/rechtsextreme-regierung-in-sachsen-anhalt-digitalminister-rene-meiss-startet-mit-interessenkonflikt-ins-amt/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "netzpolitik-49a3b09bda6c4cd1530ae3ce",
+      "category": "journalism",
+      "title": "Bedrohung eines stillgelegten Kraftwerks: Gericht will linkem Aktivisten elektronische Fußfessel aufzwingen",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/bedrohung-eines-stillgelegten-kraftwerks-gericht-will-linkem-aktivisten-elektronische-fussfessel-aufzwingen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "netzpolitik-f3178ff16ee8881d44dead20",
+      "category": "journalism",
+      "title": "Polizeiregister-Indexsystem EPRIS: EU-Strafverfolger vernetzen jetzt auch Akten zu Verdächtigen",
+      "author": "Matthias Monroy",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/polizeiregister-indexsystem-epris-eu-strafverfolger-vernetzen-jetzt-auch-akten-zu-verdaechtigen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-10"
+    },
+    {
       "id": "netzpolitik-f2e8fbff5342c5b68b724f90",
       "category": "journalism",
       "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
@@ -154,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-141e20e5f02e15f53fb5c126",
@@ -166,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-779eb4d62aaa3d8c0dfaf633",
@@ -178,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-fe692bf15254a595c70530c5",
@@ -190,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-dc0f0884ff036052613be04b",
@@ -202,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-7d158c5ded0dba155c1c4748",
@@ -214,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-d1dbf413f015d98491920a42",
@@ -226,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-b5f3c98f5156e1ea9d7bcd52",
@@ -238,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-09"
+      "added": "2026-12-10"
     },
     {
       "id": "netzpolitik-361c9dba20969769d74429fe",
@@ -673,52 +721,24 @@
       "added": "2026-11-27"
     },
     {
-      "id": "netzpolitik-4cffd50c7a81d5a44a2a5082",
-      "category": "journalism",
-      "title": "Alterskontrollen, Sorgerechtsnachweise: EU-Länder haben Bedenken zum Kids Act",
-      "author": "Anna Ströbele Romero",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/alterskontrollen-sorgerechtsnachweise-eu-laender-haben-bedenken-zum-kids-act/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-27"
+      "id": "dewiki-7641830",
+      "title": "International Stickeraward",
+      "text": "Der International Stickeraward war ein Preis für Stickerkunst und Paste-Ups, der von 2005 bis 2012 an internationale Künstler vergeben wurde. Durch die Auszeichnung sollten die vielfältigen Ausdrucksformen dieser Kunst im öffentlichen Raum gezeigt und dieser Kunstform im kulturellen Leben ein stärkeres Gewicht verschafft werden. Um einer Strafverfolgung zu entgehen, verwendeten viele Künstler bei der Teilnahme szenetypisch ein Pseudonym.\nDer mit Sachpreisen dotierte Kunstpreis wurde jährlich an drei Künstler verschiedener Nationalitäten vergeben. 2012 wurde auch ein Publikumspreis verliehen. Zu jedem Jahrgang gab es eine Ausstellung, die Gewinner und Teilnehmer des Preises in einen besonderen Fokus setzte. Der International Stickeraward wurde von rebel:art und Stickma.de organisiert.\nDie Jury war mit internationalen Experten der Szene, Journalisten und ehemaligen Gewinnern besetzt. Feste Mitglieder waren der Journalist und Blogger Alain Bieber, der Künstler Andreas Ullrich und Matthias Speck vom Klebstoff Magazin.",
+      "words": 135,
+      "topic": "Культура",
+      "level": "B2",
+      "added": "2026-12-10",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=268417750"
     },
     {
-      "id": "netzpolitik-21bd9ecfbcc1d6a0f1a8ffe8",
-      "category": "journalism",
-      "title": "Hamburg: Jetzt noch mehr Verhaltensscanner-Kameras",
-      "author": "Constanze",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/hamburg-jetzt-noch-mehr-verhaltensscanner-kameras/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-26"
-    },
-    {
-      "id": "netzpolitik-83983c50b3abc6a1ef2bf2b0",
-      "category": "journalism",
-      "title": "Wir schlagen Alarm: Eine Zugangskontrolle fürs Internet",
-      "author": "Chris Köver",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/wir-schlagen-alarm-eine-zugangskontrolle-fuers-internet/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-26"
-    },
-    {
-      "id": "netzpolitik-b95a06db4013f37b1c146525",
-      "category": "journalism",
-      "title": "Künstliche Intelligenz: Wie KI-Assistenten verschlüsselte Messenger unsicher machen",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kuenstliche-intelligenz-wie-ki-assistenten-verschluesselte-messenger-unsicher-machen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-26"
+      "id": "dewiki-7996419",
+      "title": "Ordnung der Wissenschaft",
+      "text": "Ordnung der Wissenschaft (OdW) ist eine im November 2013 in Freiburg im Breisgau gegründete kostenlos verfügbare Online-Zeitschrift für das Recht von Wissenschaft, Forschung und Lehre, die sich vornehmlich mit aktuellen Rechtsfragen des deutschen Hochschulrechts auseinandersetzt. Die Zeitschrift erscheint vierteljährlich und ist sowohl online als auch als PDF-Version erhältlich. Sie wird auf gemeinnütziger Basis herausgegeben und produziert, ihre erste Ausgabe 2014/1 ist seit November 2013 online. Für die PDF-Version wird zu jedem Jahrgang ein Inhaltsverzeichnis und ein Stichwortregister erstellt.\nThematische Schwerpunkte bilden vor allem das Recht der öffentlichen und privaten Hochschulen, das Recht des Hochschulpersonals, das Recht der außeruniversitären Forschungseinrichtungen, das Recht der Forschungsförderung, das Recht der Hochschulmedizin, das Urheber- und Erfinderrecht in Forschung und Lehre, wissenschaftsredliche und -ethische Anforderungen, Rechtsfragen der Wissenschaftspublizistik sowie Forschung und Entwicklung in der Wirtschaft und die europa- und internationalrechtlichen Bezüge des Wissenschaftsrechts.\nGegründet wurde sie von den Freiburger Juraprofessoren Manfred Löwisch, Thomas Würtenberger und der Freiburger Rechtsanwältin Cornelia Feldmann, die auch den Vorstand der Zeitschrift bilden.\nDie Redaktion besteht aus Mitarbeiterinnen und Mitarbeiter der Forschungsstelle für Hochschulrecht und Hochschularbeitsrecht.",
+      "words": 171,
+      "topic": "Наука и техника",
+      "level": "C1",
+      "added": "2026-12-10",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=261153145"
     },
     {
       "id": "dewiki-198967",
