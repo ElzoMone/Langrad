@@ -145,6 +145,42 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-2b4fca1b77840d65d0e496b3",
+      "category": "journalism",
+      "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
+      "author": "Esther Menhard",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "netzpolitik-687b32431dacba94bacc76d2",
+      "category": "journalism",
+      "title": "Elektronische Aufenthaltsüberwachung: Die entfesselte Fessel",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/elektronische-aufenthaltsueberwachung-die-entfesselte-fessel/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "netzpolitik-f25f82b8a8451b2bb07c9b4a",
+      "category": "journalism",
+      "title": "Pingback: Der neue Newsletter für Freund:innen von netzpolitik.org",
+      "author": "netzpolitik.org",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/pingback-der-neue-newsletter-fuer-freundinnen-von-netzpolitik-org/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-11"
+    },
+    {
       "id": "netzpolitik-9270b2318cc667e897417116",
       "category": "journalism",
       "title": "Digitales Bezahlen: Parlament und EU-Länder einigen sich auf Digitalen Euro",
@@ -154,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-f3f005fe17c9789860008ee6",
@@ -166,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-49a3b09bda6c4cd1530ae3ce",
@@ -178,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-f3178ff16ee8881d44dead20",
@@ -190,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-f2e8fbff5342c5b68b724f90",
@@ -202,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-141e20e5f02e15f53fb5c126",
@@ -214,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-779eb4d62aaa3d8c0dfaf633",
@@ -226,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-fe692bf15254a595c70530c5",
@@ -238,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-dc0f0884ff036052613be04b",
@@ -250,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-10"
+      "added": "2026-12-11"
     },
     {
       "id": "netzpolitik-7d158c5ded0dba155c1c4748",
@@ -683,42 +719,6 @@
       "text": "",
       "words": 0,
       "added": "2026-11-30"
-    },
-    {
-      "id": "netzpolitik-1fa887b4e7d880c18adb22e7",
-      "category": "journalism",
-      "title": "Überwachung von Sea-Watch-Sprecherin: „Der Angriff auf uns ist Teil eines Angriffs auf die Demokratie“",
-      "author": "Anna Biselli",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/ueberwachung-von-sea-watch-sprecherin-der-angriff-auf-uns-ist-teil-eines-angriffs-auf-die-demokratie/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-29"
-    },
-    {
-      "id": "netzpolitik-e2cf273bd5a2895c04ca57d5",
-      "category": "journalism",
-      "title": "Digitale Gewalt: Die Hälfte aller gewalttätigen Partner greift auch mit Technik an",
-      "author": "Martin Schwarzbeck",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/digitale-gewalt-die-haelfte-aller-gewalttaetigen-partner-greift-auch-mit-technik-an/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "netzpolitik-87f67cf891ad80af8108e4d1",
-      "category": "journalism",
-      "title": "Verbraucherzentrale: Rechtmäßiger Einsatz der Meta-Brille im Alltag „kaum möglich“",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/verbraucherzentrale-rechtmaessiger-einsatz-der-meta-brille-im-alltag-kaum-moeglich/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-27"
     },
     {
       "id": "dewiki-7641830",
