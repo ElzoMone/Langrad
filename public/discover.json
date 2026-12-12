@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-abc97f1208c110e3853c80f0",
+      "category": "journalism",
+      "title": "KW 50: Die Woche, in der ich mich sehr erschrocken habe",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/kw-50-die-woche-in-der-ich-mich-sehr-erschrocken-habe/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-12"
+    },
+    {
+      "id": "netzpolitik-7bf6ef35a086cfdf8a8f9e73",
+      "category": "journalism",
+      "title": "Geschlechtsspezifische Gewalt: Eine Datenbank gegen klagende Schutzsuchende",
+      "author": "Timo Stukenberg",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/geschlechtsspezifische-gewalt-eine-datenbank-gegen-klagende-schutzsuchende/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-12"
+    },
+    {
       "id": "netzpolitik-2b4fca1b77840d65d0e496b3",
       "category": "journalism",
       "title": "Öffentliche Verwaltung: Bund weicht rechtliche Hürden für KI-Einsatz auf",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-687b32431dacba94bacc76d2",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-f25f82b8a8451b2bb07c9b4a",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-9270b2318cc667e897417116",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-f3f005fe17c9789860008ee6",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-49a3b09bda6c4cd1530ae3ce",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-f3178ff16ee8881d44dead20",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-f2e8fbff5342c5b68b724f90",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-141e20e5f02e15f53fb5c126",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-779eb4d62aaa3d8c0dfaf633",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-11"
+      "added": "2026-12-12"
     },
     {
       "id": "netzpolitik-fe692bf15254a595c70530c5",
@@ -697,28 +721,14 @@
       "added": "2026-11-30"
     },
     {
-      "id": "netzpolitik-c6720cd546d95e1170afce13",
-      "category": "journalism",
-      "title": "Trump und Huang: Die Tech-Oligarchie ist außer Kontrolle",
-      "author": "Tomas Rudl",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/trump-und-huang-die-tech-oligarchie-ist-ausser-kontrolle/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-30"
-    },
-    {
-      "id": "netzpolitik-6c132da505d641bf07562aa0",
-      "category": "journalism",
-      "title": "Kürzungen bei \"Demokratie leben\": „Antifeminismus kann eine Radikalisierungspipeline sein“",
-      "author": "Chris Köver",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kuerzungen-bei-demokratie-leben-antifeminismus-kann-eine-radikalisierungspipeline-sein/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-11-30"
+      "id": "dewiki-36927",
+      "title": "Ludwig IV. (HRR)",
+      "text": "Ludwig IV. (bekannt als Ludwig der Bayer, lateinisch Ludovicus Bavarus; * 1282 oder 1286 in München; † 11. Oktober 1347 in Puch bei Fürstenfeldbruck) aus dem Haus Wittelsbach war ab 1314 römisch-deutscher König und ab 1328 Kaiser des Heiligen Römischen Reiches.\nNach dem Tod Kaiser Heinrichs VII. aus dem Haus Luxemburg wurden im römisch-deutschen Reich im Jahre 1314 mit dem Wittelsbacher Ludwig und dem Habsburger Friedrich zwei Könige gewählt und gekrönt. Der Thronstreit dauerte mehrere Jahre an und fand in der Schlacht bei Mühldorf 1322 eine Vorentscheidung für die wittelsbachische Seite. Durch den Münchner Vertrag von 1325 wurde für kurze Zeit ein für das mittelalterliche Reich bislang völlig unbekanntes Doppelkönigtum festgelegt und der Thronstreit beigelegt. Ludwigs Eingreifen in Reichsitalien entfachte einen Konflikt mit dem Papsttum, der von 1323/24 bis zu seinem Tod 1347, fast seine gesamte Herrschaftszeit, andauerte. Der Wittelsbacher verfiel 1324 der Exkommunikation und blieb bis zu seinem Tod im Kirchenbann. Während des Konfliktes mit der Kurie entwickelte sich die Reichsverfassung in eine säkulare Richtung. Im Jahre 1328 fand eine „papstfreie“ Kaiserkrönung statt, indem Ludwig die Kaiserkrone vom römischen Volk empfing. Ludwig war der erste Wittelsbacher als römisch-deutscher Kaiser. Im 14. Jahrhundert wurde er von kurialen und papstnahen Quellen in gezielter Herabsetzung mit dem Beinamen „der Bayer“ (Bavarus) belegt. Seit den 1330er Jahren verfolgte Ludwig eine intensivere Hausmachtpolitik und erwarb mit Niederbayern und Tirol große Gebiete. Der Herrschaftsausbau gefährdete aber auch die Konsensherrschaft mit den Fürsten als wesentliches Herrschaftsmuster des 14. Jahrhunderts. Diese Spannungen im Gleichgewicht zwischen Fürsten und Kaiser führten 1346 zur Wahl Karls IV. als Gegenkönig. Ludwig starb 1347 im Kirchenbann. In der modernen Spätmittelalterforschung wird seine Regierungszeit, die nicht ohne Erfolge war, differenziert betrachtet.",
+      "words": 259,
+      "topic": "История",
+      "level": "B1",
+      "added": "2026-12-12",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=271491806"
     },
     {
       "id": "dewiki-7641830",
