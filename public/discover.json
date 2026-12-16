@@ -145,6 +145,42 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-8d6dd4e93dc790077d5d5d32",
+      "category": "journalism",
+      "title": "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/staatliche-transparenz-dobrindt-scheitert-mit-angriff-auf-informationsfreiheit/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "netzpolitik-d85a125a284f74543d0b95f6",
+      "category": "journalism",
+      "title": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
+      "author": "Ingo Dachwitz",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "netzpolitik-3708d4a54db4944e540b8f4c",
+      "category": "journalism",
+      "title": "Für freiheitliche Grundrechte: Staatliche Überwachung zu beleuchten, ist Teil unserer DNA",
+      "author": "Constanze",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/fuer-freiheitliche-grundrechte-staatliche-ueberwachung-zu-beleuchten-ist-teil-unserer-dna/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-16"
+    },
+    {
       "id": "netzpolitik-b2d0a75793da1dd297030f61",
       "category": "journalism",
       "title": "Neues aus dem Fernsehrat (116): Alle zusammen gegen den Faschismus",
@@ -685,40 +721,14 @@
       "added": "2026-12-03"
     },
     {
-      "id": "netzpolitik-b41bc8a3764099f6cab124e9",
-      "category": "journalism",
-      "title": "Breakpoint: Creepy Functions",
-      "author": "Carla Siepmann",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/breakpoint-creepy-functions/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-03"
-    },
-    {
-      "id": "netzpolitik-e7831574c0a083a41779c646",
-      "category": "journalism",
-      "title": "KW 48: Die Woche, in der zivilgesellschaftliche Projekte um ihre Existenz ringen",
-      "author": "Anna Biselli",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kw-48-die-woche-in-der-zivilgesellschaftliche-projekte-um-ihre-existenz-ringen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-01"
-    },
-    {
-      "id": "netzpolitik-eced80cf05dfcadfe5e5ab8b",
-      "category": "journalism",
-      "title": "KI-Kritik für Imbiss-Flyer: Im Auge des Betrachters",
-      "author": "Lucas Fiola",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/ki-kritik-imbissbude-im-auge-des-betrachters/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-01"
+      "id": "dewiki-5978863",
+      "title": "Maleku",
+      "text": "Die Maleku, ein Zweig der Chibchas, sind wie die Bribri, Brunca und Chorotega ein indigenes Volk in Costa Rica, das heute im Guatuso Indigena Reservat nahe der Stadt San Rafael de Guatuso (kurz 'Guatuso') beheimatet ist. Ca. 600 Menschen (früher waren es mal 23 Dörfer) leben heute im Reservat, Menschen von außerhalb sind in der Gemeinschaft dennoch willkommen. Vor der spanischen Besiedlung vergrößerte sich ihre Gegend weiter in Richtung Westen zum Rincón de la Vieja und schloss den Vulkan Arenal zum Süden und de Río Celeste als heilige Aufstellungsorte mit ein. Heute konzentrieren sich ihre Gebiete mehr auf den Süden des Ortes Guatuso südlich von San Rafael de Guatuso, eine Stunde nördlich von La Fortuna.",
+      "words": 113,
+      "topic": "География",
+      "level": "B2",
+      "added": "2026-12-16",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=199636322"
     },
     {
       "id": "dewiki-6144776",
