@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-24320dc12af809506b6df073",
+      "category": "journalism",
+      "title": "Nach OK aus Brüssel: Wann kommt denn nun Frankreichs Social-Media-Verbot?",
+      "author": "Sebastian Meineck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/nach-ok-aus-bruessel-wann-kommt-denn-nun-frankreichs-social-media-verbot/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-17"
+    },
+    {
+      "id": "netzpolitik-e9fb9b587400b778b0d961a6",
+      "category": "journalism",
+      "title": "UN-Sonderberichterstatterinnen: Zweifel an der irischen Datenschutzbehörde",
+      "author": "Tomas Rudl",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/un-sonderberichterstatterinnen-zweifel-an-der-irischen-datenschutzbehoerde/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-17"
+    },
+    {
       "id": "netzpolitik-8d6dd4e93dc790077d5d5d32",
       "category": "journalism",
       "title": "Staatliche Transparenz: Dobrindt scheitert mit Angriff auf Informationsfreiheit",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-d85a125a284f74543d0b95f6",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-3708d4a54db4944e540b8f4c",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-b2d0a75793da1dd297030f61",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-efa93df95bb05db035e57f60",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-60a62ea8808dce341c3468be",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-383159a37f6effd0167cf535",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-53ed475e84783e1f75af3886",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-29a171bfe419908f85eeaa18",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-abc97f1208c110e3853c80f0",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-16"
+      "added": "2026-12-17"
     },
     {
       "id": "netzpolitik-7bf6ef35a086cfdf8a8f9e73",
@@ -697,28 +721,14 @@
       "added": "2026-12-04"
     },
     {
-      "id": "netzpolitik-5a909c07e2b827d532b22744",
-      "category": "journalism",
-      "title": "Wir machen Menschen sichtbar: Hand in Hand für eine solidarische Gesellschaft",
-      "author": "Anna Biselli",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/wir-machen-menschen-sichtbar-hand-in-hand-fuer-eine-solidarische-gesellschaft/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-03"
-    },
-    {
-      "id": "netzpolitik-08cbbe97690d749c7c23560e",
-      "category": "journalism",
-      "title": "Bezahlkarte für Geflüchtete: „Es fühlt sich an wie eine Kollektivstrafe“",
-      "author": "Muna Turki",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/bezahlkarte-fuer-gefluechtete-es-fuehlt-sich-an-wie-eine-kollektivstrafe/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-03"
+      "id": "dewiki-9720940",
+      "title": "Großsteingrab Klein Ziethen",
+      "text": "Das Großsteingrab Klein Ziethen war eine megalithische Grabanlage vermutlich der jungsteinzeitlichen Trichterbecherkultur bei Klein Ziethen, einem Ortsteil von Ziethen im Landkreis Barnim (Brandenburg). Es wurde 1985/86 beim Pflügen auf einer Geländekuppe entdeckt und zerstört. Eine Notgrabung erbrachte nur wenige Ergebnisse. Das Grab bestand aus mehreren großen Findlingen, die von einer Steinpackung umgeben waren. Über Maße und Ausrichtung liegen keine Angaben vor. Auch der Typ ist nicht bestimmbar, Eberhard Kirsch ordnet die Anlage nur allgemein als Großsteingrab oder mögliche Blockkammer ein, Hans-Jürgen Beier allgemein als Großsteingrab. Während der Bergung wurden im Abraum menschliche Skelettreste gefunden, darunter Schädelfragmente und Zähne. Grabbeigaben wurden nicht festgestellt.",
+      "words": 101,
+      "topic": "География",
+      "level": "B1",
+      "added": "2026-12-17",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=205868345"
     },
     {
       "id": "dewiki-5978863",
