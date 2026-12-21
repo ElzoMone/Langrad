@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-4abdd0bcce622fd9523f3231",
+      "category": "journalism",
+      "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
+      "author": "Matthias Marx",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "netzpolitik-dd6ac07e698546fbf01230fb",
+      "category": "journalism",
+      "title": "Alarm: Uns fehlen noch 205.000 Euro – jetzt wird es ernst.",
+      "author": "netzpolitik.org",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/alarm-uns-fehlen-noch-205-000-euro-jetzt-wird-es-ernst/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-21"
+    },
+    {
       "id": "netzpolitik-d989f2c0edae9a445968631f",
       "category": "journalism",
       "title": "KW 51: Die Woche, in der uns rund 220.000 Euro fehlen",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-5568794a985072f77164c4ef",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-e5f9ff84f10a99d6ee7103ac",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-e4c32ffca299afc0754ca711",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-7a467d9c1ad69436e06ed5b5",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-6e170fea19b362833b81801b",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-80b03f249e566684ebdd6856",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-bf098ec048110e20fcb1be2d",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-c9b2e1515241b3d69689a39b",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-a38e6e456d60ed9c8a0e5df8",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-20"
+      "added": "2026-12-21"
     },
     {
       "id": "netzpolitik-24320dc12af809506b6df073",
@@ -697,28 +721,14 @@
       "added": "2026-12-08"
     },
     {
-      "id": "netzpolitik-02fa13726fa8f53b613b906a",
-      "category": "journalism",
-      "title": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
-      "author": "Esther Menhard",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/verwaltungsdigitalisierung-niedrige-huerden-fuer-datenaustausch-hohe-huerden-fuer-transparenz-und-widerspruch/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-07"
-    },
-    {
-      "id": "netzpolitik-75e70097c9778e0c46bf473d",
-      "category": "journalism",
-      "title": "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/brief-an-rot-gruen-rot-ccc-amnesty-und-co-fordern-kurswechsel-in-berlins-sicherheitspolitik/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-07"
+      "id": "dewiki-3863608",
+      "title": "Vinica (Slowakei)",
+      "text": "Vinica (bis 1948 slowakisch „Nekyje“, bis 1927 auch „Nekynce“; deutsch Ninik, ungarisch Ipolynyék, älter auch Nyék) ist eine Gemeinde im Okres Veľký Krtíš zirka 24 Kilometer südwestlich des Hauptortes Veľký Krtíš am Rand des Talbeckens der Ipeľ im Süden der Slowakei, nahe der Grenze zu Ungarn.\nDie heutige Gemeinde entstand am 8. Dezember 1905 durch den Zusammenschluss der Orte Dolné Nekyje, Horné Nekyje und Kostolnica. Auch die Ansiedlung Leklinec, welche nordöstlich der Gemeinde liegt, gehört zum Ort.\n1135 wurde der Ort auf einer Liste von König Béla II. erwähnt und 1156 zum ersten Mal schriftlich eine Siedlung mit dem Namen Nek verzeichnet. 1351 wurde schon zwischen Also Nyek és Felseö Nyek – d. h. zwischen einem unteren und einem oberen Ortsteil – unterschieden.\nBis 1918 gehörte die Gemeinde im Komitat Hont zum Königreich Ungarn (dort war es Sitz einer Stuhlbezirksverwaltung) und kam dann zur neu entstandenen Tschechoslowakei. Durch den Ersten Wiener Schiedsspruch kam sie von 1938 bis 1945 kurzzeitig wieder zu Ungarn.\nDie Bevölkerung lebt hauptsächlich von der Landwirtschaft, der Viehzucht und vom Weinbau und besteht überwiegend aus Magyaren – etwa 12 % der Einwohner bekennen sich zur slowakischen Nationalität.",
+      "words": 174,
+      "topic": "География",
+      "level": "B1",
+      "added": "2026-12-21",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=255934938"
     },
     {
       "id": "dewiki-4640672",
