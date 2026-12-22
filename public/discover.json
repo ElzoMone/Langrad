@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-302e0081103f34a047cbb185",
+      "category": "journalism",
+      "title": "Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/ausweispflicht-fuer-app-entwickler-2027-macht-google-es-schwerer-selbstbestimmt-software-zu-installieren/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "netzpolitik-a499bd9d6412635b77d8b68b",
+      "category": "journalism",
+      "title": "Predator-Skandal: Trojaner-Hersteller bringt griechische Regierung in Bedrängnis",
+      "author": "Tomas Rudl",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/predator-skandal-trojaner-hersteller-bringt-griechische-regierung-in-bedraengnis/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-22"
+    },
+    {
       "id": "netzpolitik-4abdd0bcce622fd9523f3231",
       "category": "journalism",
       "title": "Zweckentfremdet: Digitale Ermittlungen ohne Grenzen",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-dd6ac07e698546fbf01230fb",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-d989f2c0edae9a445968631f",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-5568794a985072f77164c4ef",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-e5f9ff84f10a99d6ee7103ac",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-e4c32ffca299afc0754ca711",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-7a467d9c1ad69436e06ed5b5",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-6e170fea19b362833b81801b",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-80b03f249e566684ebdd6856",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-bf098ec048110e20fcb1be2d",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "id": "netzpolitik-c9b2e1515241b3d69689a39b",
@@ -691,30 +715,6 @@
       "author": "Tomas Rudl",
       "source": "netzpolitik.org",
       "sourceURL": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-08"
-    },
-    {
-      "id": "netzpolitik-e5bbdcbbb268c76864724d8c",
-      "category": "journalism",
-      "title": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
-      "author": "Sebastian Meineck",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-08"
-    },
-    {
-      "id": "netzpolitik-095fb51c198f31a9e732e43a",
-      "category": "journalism",
-      "title": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
-      "author": "Timur Vorkul",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich/",
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
