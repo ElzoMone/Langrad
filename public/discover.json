@@ -145,6 +145,66 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-a31540655e46b6d4cf15c9fa",
+      "category": "journalism",
+      "title": "Elektronische Fußfessel: „Die Annahme, mein Mandant sei gefährlich, hat keine Grundlage“",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/elektronische-fussfessel-die-annahme-mein-mandant-sei-gefaehrlich-hat-keine-grundlage/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "netzpolitik-1ba2fb161bf8790889dba209",
+      "category": "journalism",
+      "title": "Massiver Beschwerdeanstieg: Wie Datenschutzbehörden mit der KI-Flut umgehen",
+      "author": "Ingo Dachwitz",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/massiver-beschwerdeanstieg-wie-datenschutzbehoerden-mit-der-ki-flut-umgehen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "netzpolitik-6aefd712cd268d11f4fb8e62",
+      "category": "journalism",
+      "title": "BSI warnt vor Risiken bei „d‑you“: Digitalministerium muss bei digitaler Brieftasche nachsitzen",
+      "author": "Daniel Leisegang",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/bsi-warnt-vor-risiken-bei-dyou-digitalministerium-muss-bei-digitaler-brieftasche-nachsitzen/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "netzpolitik-4704caabcb0497db3373fc75",
+      "category": "journalism",
+      "title": "So funktioniert die Elektrofessel: Polizeieinsatz wegen Akkuproblem",
+      "author": "Martin Schwarzbeck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/so-funktioniert-die-elektrofessel-polizeieinsatz-wegen-akkuproblem/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "netzpolitik-4f655f3ee0685f7b0b79d4e1",
+      "category": "journalism",
+      "title": "Kritik an Vorratsdatenspeicherung: Drei Monate auf Vorrat – aber ohne Begründung",
+      "author": "Markus Reuter",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-23"
+    },
+    {
       "id": "netzpolitik-302e0081103f34a047cbb185",
       "category": "journalism",
       "title": "Ausweispflicht für App-Entwickler: 2027 macht Google es schwerer, selbstbestimmt Software zu installieren",
@@ -154,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-a499bd9d6412635b77d8b68b",
@@ -166,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-4abdd0bcce622fd9523f3231",
@@ -178,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-dd6ac07e698546fbf01230fb",
@@ -190,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-d989f2c0edae9a445968631f",
@@ -202,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-5568794a985072f77164c4ef",
@@ -214,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-e5f9ff84f10a99d6ee7103ac",
@@ -226,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "id": "netzpolitik-e4c32ffca299afc0754ca711",
@@ -659,66 +719,6 @@
       "text": "",
       "words": 0,
       "added": "2026-12-09"
-    },
-    {
-      "id": "netzpolitik-09415a2383b0f886854c55b4",
-      "category": "journalism",
-      "title": "Trugbild: Schoßhund als Nebenjob",
-      "author": "Vincent Först",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/trugbild-schosshund-als-nebenjob/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "netzpolitik-becf0fcedd49dc92478a338a",
-      "category": "journalism",
-      "title": "Interview: Droht uns die Kryptokalypse, Herr Neumann?",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "netzpolitik-d761fac0d695e75871961fdc",
-      "category": "journalism",
-      "title": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
-      "author": "Daniel Leisegang",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "netzpolitik-ecc17f95ef93775f8d997d2c",
-      "category": "journalism",
-      "title": "Melde-Mechanismen: Meta bessert oberflächlich nach",
-      "author": "Anna Ströbele Romero",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-08"
-    },
-    {
-      "id": "netzpolitik-1204782474fd211c8e75bd82",
-      "category": "journalism",
-      "title": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
-      "author": "Tomas Rudl",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-08"
     },
     {
       "id": "dewiki-3863608",
