@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-19b86d9694755214d98314d0",
+      "category": "journalism",
+      "title": "Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“",
+      "author": "Daniel Leisegang",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-25"
+    },
+    {
+      "id": "netzpolitik-26fb5a57ff5e1a51e7d22936",
+      "category": "journalism",
+      "title": "Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress",
+      "author": "Sebastian Meineck",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/im-livestream-oder-vor-ort-17-spannende-vortraege-auf-dem-chaos-communication-congress/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-25"
+    },
+    {
       "id": "netzpolitik-4c250250923991e9610b6800",
       "category": "journalism",
       "title": "Netzpolitischer Jahresrückblick: Was uns 2026 umgetrieben hat – und worauf wir 2027 unseren Blick richten",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-bba5b6607ecf9a8b914b2fe2",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-bfabffd2564cdc5624d56096",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-a31540655e46b6d4cf15c9fa",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-1ba2fb161bf8790889dba209",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-6aefd712cd268d11f4fb8e62",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-4704caabcb0497db3373fc75",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-4f655f3ee0685f7b0b79d4e1",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-302e0081103f34a047cbb185",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-a499bd9d6412635b77d8b68b",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-24"
+      "added": "2026-12-25"
     },
     {
       "id": "netzpolitik-4abdd0bcce622fd9523f3231",
@@ -697,28 +721,24 @@
       "added": "2026-12-11"
     },
     {
-      "id": "netzpolitik-dc0f0884ff036052613be04b",
-      "category": "journalism",
-      "title": "Gefahrenabwehr in Berlin: Dieser Mann soll eine elektronische Fußfessel tragen, weil er an einem Kraftwerk vorbeipaddelte",
-      "author": "Martin Schwarzbeck",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/gefahrenabwehr-in-berlin-dieser-mann-soll-eine-elektronische-fussfessel-tragen-weil-er-an-einem-kraftwerk-vorbeipaddelte/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-11"
+      "id": "dewiki-16915",
+      "title": "Pharmazie",
+      "text": "Pharmazie (von altgriechisch φάρμακον pharmakon, deutsch ‚Heilmittel‘, ‚Medikament‘, ‚Gift‘, ‚Zaubermittel‘, zurückgehend auf die Wurzel *φάρμα- phárma, deutsch ‚Zauber‘, ‚Blendwerk‘) oder Pharmazeutik (von altgriechisch φαρμακευτική  ‚Pharmakotherapie‘), deutsch auch Arzneikunde, ist eine interdisziplinäre Wissenschaft, die sich mit der Beschaffenheit, Wirkung, Entwicklung, Prüfung, Herstellung und Abgabe von Arzneimitteln befasst. Die Pharmazie vereint dabei Aspekte aus verschiedenen Naturwissenschaften, vor allem aus der Chemie, Biologie und Physik, mit medizinischen Themen.\nAls Pharmazeut/Pharmazeutin werden in Deutschland Personen bezeichnet, die nach einer qualifizierenden Ausbildung im Gebiet der Pharmazie tätig sind.\nEs handelt sich nicht um eine geschützte Berufsbezeichnung, sondern um einen Oberbegriff für verschiedene Berufe.\n\nPharmaforschung findet sowohl in Pharmaunternehmen als auch an Universitäten statt. Bevor neue Arzneimittel ihren Weg in die Apotheken und Krankenhausapotheken finden, müssen sie von Arzneimittelbehörden zugelassen werden (Arzneimittelzulassung).",
+      "words": 127,
+      "topic": "Наука и техника",
+      "level": "B2",
+      "added": "2026-12-25",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=269170067"
     },
     {
-      "id": "netzpolitik-7d158c5ded0dba155c1c4748",
-      "category": "journalism",
-      "title": "Live-Blog aus Magdeburg: AfD-Regierung steht fest",
-      "author": "Carla Rochel",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-afd-regierung-steht-fest/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-10"
+      "id": "dewiki-484899",
+      "title": "Überseegebiet",
+      "text": "Ein Überseegebiet ist ein Territorium, dessen Mutterland sich weit entfernt, in der Regel auf einem anderen Kontinent befindet. Überseegebiete haben meistens einen Sonderstatus im Vergleich zu den anderen Territorien des Staates, eigene Briefmarken und manchmal sogar eigene Währungen. Sie sind Überbleibsel der verschiedenen Kolonialreiche, die im 20. Jahrhundert nahezu vollständig verschwanden. Bis auf die Ansprüche mehrerer Staaten in der Antarktis, den spanischen Exklaven in Nordafrika, Gibraltar und Französisch-Guayana handelt es sich bei Überseegebieten heute ausschließlich um Inseln. Das größte Überseegebiet ist das mit Dänemark verbundene Grönland.\nDie Bezeichnung bürgerte sich als Synonym, später im Verlaufe der allgemeinen Dekolonisation als Ersatz für „Kolonie“ ein; beispielsweise im Falle der Überseeprovinzen Portugals. Zumindest in der Theorie ging damit eine Aufwertung des Gebietes und dessen Einwohner im rechtlichen Status mit einher. Die rechtliche Situation dieser Gebiete unterscheidet sich aber sehr stark voneinander. Bei manchen Überseegebieten reicht die Autonomie so weit, dass sie dem Mutterland gleichgestellt sind und nur in Außenpolitik und Verteidigung von diesem vertreten werden. Die Cookinseln gelten zum Beispiel als offiziell unabhängig, aber in „freier Assoziierung mit Neuseeland“. Oft bestehen auch Ansprüche benachbarter Staaten auf die Überseegebiete.",
+      "words": 184,
+      "topic": "История",
+      "level": "B2",
+      "added": "2026-12-25",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=265123866"
     },
     {
       "id": "dewiki-1789342",
