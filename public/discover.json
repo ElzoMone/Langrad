@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-58db85bc5c7905e06475130f",
+      "category": "journalism",
+      "title": "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
+      "author": "Anna Biselli",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/autistici-inventati-heute-sind-wir-es-morgen-ist-es-jemand-anderes/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-28"
+    },
+    {
+      "id": "netzpolitik-a8548a4de43aa2cc99605215",
+      "category": "journalism",
+      "title": "Digitale Brieftasche „d‑you“: Von gebrochenen Versprechen und „faktischem Nutzungszwang“",
+      "author": "Daniel Leisegang",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-28"
+    },
+    {
       "id": "netzpolitik-ba9e1f59c9e9022fbe3a5e4c",
       "category": "journalism",
       "title": "Breakpoint: Zukunft ist ein Verb",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-f2a38751c13e9693936b8f44",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-887f458d1833d4307a258ae6",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-19b86d9694755214d98314d0",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-26fb5a57ff5e1a51e7d22936",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-4c250250923991e9610b6800",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-bba5b6607ecf9a8b914b2fe2",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-bfabffd2564cdc5624d56096",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-a31540655e46b6d4cf15c9fa",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-1ba2fb161bf8790889dba209",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-27"
+      "added": "2026-12-28"
     },
     {
       "id": "netzpolitik-6aefd712cd268d11f4fb8e62",
@@ -697,28 +721,14 @@
       "added": "2026-12-14"
     },
     {
-      "id": "netzpolitik-f3178ff16ee8881d44dead20",
-      "category": "journalism",
-      "title": "Polizeiregister-Indexsystem EPRIS: EU-Strafverfolger vernetzen jetzt auch Akten zu Verdächtigen",
-      "author": "Matthias Monroy",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/polizeiregister-indexsystem-epris-eu-strafverfolger-vernetzen-jetzt-auch-akten-zu-verdaechtigen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-14"
-    },
-    {
-      "id": "netzpolitik-f2e8fbff5342c5b68b724f90",
-      "category": "journalism",
-      "title": "Netzneutralität: Wem es Digitalminister Wildberger recht machen möchte",
-      "author": "Tomas Rudl",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-13"
+      "id": "dewiki-9245614",
+      "title": "De-Bao Wang",
+      "text": "De-Bao Wang, auch T. P. Wang, (chinesisch 王德寶 / 王德宝, Pinyin Wáng Débǎo, W.-G. Wang Te-pao; * 7. Mai 1918 in Huangqiao, Taixing in der Provinz Jiangsu; † 2002) war ein chinesischer Biochemiker, bekannt für Forschung zur Transfer-RNA.\nWang studierte an der Universität Chongqing mit dem Bachelor-Abschluss 1940 und war dort Assistent und Dozent. 1947 ging er an die Louisiana State University in Baton Rouge und 1948 an die Washington University, an der er 1949 seinen Master-Abschluss erhielt. 1951 wurde er an der Case Western Reserve University promoviert. Als Post-Doktorand war er an der Johns Hopkins University, bevor er 1955 nach China zurückkehrte. Dort war er am Institut für Biochemie der Chinesischen Akademie der Wissenschaften in Shanghai, an dem er 1960 Professor wurde.\n1962 bis 1982 arbeitete er mit rund 100 Mitarbeitern an der Totalsynthese von Alanin-t-RNA (sie war 1964 vom Nobelpreisträger Robert W. Holley als erste t-RNA sequenziert worden).  Das war die erste biologisch aktive t-RNA, die in Totalsynthese synthetisiert wurde.",
+      "words": 146,
+      "topic": "Наука и техника",
+      "level": "B1",
+      "added": "2026-12-28",
+      "sourceURL": "https://de.wikipedia.org/w/index.php?oldid=214190935"
     },
     {
       "id": "dewiki-4874716",
