@@ -145,6 +145,30 @@
       "words": 116
     },
     {
+      "id": "netzpolitik-95918e940a1a4c6278c6d40c",
+      "category": "journalism",
+      "title": "Der Countdown läuft: Uns fehlen noch rund 100.000 Euro!",
+      "author": "netzpolitik.org",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/der-countdown-laeuft-uns-fehlen-noch-rund-100-000-euro/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "netzpolitik-a79b17d1d55d7768625352ac",
+      "category": "journalism",
+      "title": "Sicherheitsforscher warnt: Kriminelle können digitale Brieftasche „d‑you“ kapern",
+      "author": "Daniel Leisegang",
+      "source": "netzpolitik.org",
+      "sourceURL": "https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/",
+      "topic": "Общество и технологии",
+      "text": "",
+      "words": 0,
+      "added": "2026-12-29"
+    },
+    {
       "id": "netzpolitik-58db85bc5c7905e06475130f",
       "category": "journalism",
       "title": "Autistici/Inventati: „Heute sind wir es, morgen ist es jemand anderes“",
@@ -154,7 +178,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-a8548a4de43aa2cc99605215",
@@ -166,7 +190,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-ba9e1f59c9e9022fbe3a5e4c",
@@ -178,7 +202,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-f2a38751c13e9693936b8f44",
@@ -190,7 +214,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-887f458d1833d4307a258ae6",
@@ -202,7 +226,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-19b86d9694755214d98314d0",
@@ -214,7 +238,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-26fb5a57ff5e1a51e7d22936",
@@ -226,7 +250,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-4c250250923991e9610b6800",
@@ -238,7 +262,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-bba5b6607ecf9a8b914b2fe2",
@@ -250,7 +274,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-bfabffd2564cdc5624d56096",
@@ -262,7 +286,7 @@
       "topic": "Общество и технологии",
       "text": "",
       "words": 0,
-      "added": "2026-12-28"
+      "added": "2026-12-29"
     },
     {
       "id": "netzpolitik-a31540655e46b6d4cf15c9fa",
@@ -695,30 +719,6 @@
       "text": "",
       "words": 0,
       "added": "2026-12-16"
-    },
-    {
-      "id": "netzpolitik-f3f005fe17c9789860008ee6",
-      "category": "journalism",
-      "title": "Rechtsextreme Regierung in Sachsen-Anhalt: Digitalminister René Meiß startet mit Interessenkonflikt ins Amt",
-      "author": "Markus Reuter",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/rechtsextreme-regierung-in-sachsen-anhalt-digitalminister-rene-meiss-startet-mit-interessenkonflikt-ins-amt/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-14"
-    },
-    {
-      "id": "netzpolitik-49a3b09bda6c4cd1530ae3ce",
-      "category": "journalism",
-      "title": "Bedrohung eines stillgelegten Kraftwerks: Gericht will linkem Aktivisten elektronische Fußfessel aufzwingen",
-      "author": "Martin Schwarzbeck",
-      "source": "netzpolitik.org",
-      "sourceURL": "https://netzpolitik.org/2026/bedrohung-eines-stillgelegten-kraftwerks-gericht-will-linkem-aktivisten-elektronische-fussfessel-aufzwingen/",
-      "topic": "Общество и технологии",
-      "text": "",
-      "words": 0,
-      "added": "2026-12-14"
     },
     {
       "id": "dewiki-9245614",
