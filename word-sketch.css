@@ -1,0 +1,107 @@
+/* Langrad Word Sketch — Step 1: hand-drawn stroke-by-stroke word illustrations.
+ * Pure client-side SVG strokes (no external API calls, no raw HTML injection).
+ */
+.lr-word-sketch {
+  margin: 10px 0 14px;
+  padding: 10px 12px 9px;
+  border-radius: 8px;
+  border: 1px solid #d7e2e9;
+  background: #ffffff;
+  color: #1b1f24;
+  max-width: 240px;
+  box-shadow: 0 1px 2px rgba(20, 38, 54, 0.05);
+}
+
+html[data-theme="tfr"] .lr-word-sketch,
+html[data-theme="loji"] .lr-word-sketch {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: #fbfbfc;
+}
+
+.lr-word-sketch-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 6 / 5;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.lr-word-sketch-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.lr-word-sketch-stroke {
+  fill: none;
+  stroke: #1b1f24;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lr-word-sketch-stroke.is-accent {
+  stroke: #1b1f24;
+  stroke-width: 2.4;
+}
+
+.lr-word-sketch-pen {
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 140ms ease;
+}
+
+.lr-word-sketch-pen.is-active {
+  opacity: 1;
+}
+
+.lr-word-sketch-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #edf2f5;
+  font: 500 11px/1.3 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #5b7284;
+}
+
+.lr-word-sketch-caption {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lr-word-sketch-replay {
+  flex: none;
+  border: 1px solid #d2dfe7;
+  background: #f6f9fb;
+  color: #365770;
+  border-radius: 4px;
+  padding: 2px 7px;
+  font: 500 11px/1.35 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.lr-word-sketch-replay:hover {
+  background: #e9f1f6;
+}
+
+.lr-word-sketch-replay:focus-visible {
+  outline: 2px solid #2b6cb0;
+  outline-offset: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lr-word-sketch-pen {
+    display: none !important;
+  }
+}
