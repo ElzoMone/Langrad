@@ -6,7 +6,7 @@
  * Bump VERSION when changing offline behavior. HTML/CSS/JS are network-first
  * even without bumping, so new site deployments are not held hostage by SW.
  */
-const VERSION="2026-11-13-chapter-audio";
+const VERSION="2026-12-31-word-sketch";
 const PREFIX="langrad-pwa-";
 const SHELL_CACHE=PREFIX+"shell-"+VERSION;
 const DICT_CACHE=PREFIX+"dict-"+VERSION;
@@ -53,7 +53,9 @@ const CORE=[
  "/books/public-catalog.js",
  "/books/chapter-audio.js",
  "/books/public-catalog.css",
- "/discover.js"
+ "/discover.js",
+ "/word-sketch.css",
+ "/word-sketch.js"
 ];
 const OPTIONAL=[
  "/dictionary.json",
@@ -65,7 +67,8 @@ const OPTIONAL=[
  "/books/public-covers.json",
  "/books/public-vocabulary.json",
  "/books/catalog.json",
- "/books/chapter-audio.json"
+ "/books/chapter-audio.json",
+ "/word-sketches.json"
 ];
 const SHELL_PATHS=new Set([...CORE,...OPTIONAL,"/index.html"]);
 const isDictionary=(path)=>{
